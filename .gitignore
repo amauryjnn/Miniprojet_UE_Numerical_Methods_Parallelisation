@@ -1,4 +1,2 @@
 data/*.mat
-
-# Infos et consignes
-Infos et consignes/
+.ipynb_checkpoints/
